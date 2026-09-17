@@ -1,0 +1,7 @@
+{
+  "name": "Student-card",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
